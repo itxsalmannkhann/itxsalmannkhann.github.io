@@ -26,29 +26,6 @@ onto Netlify Drop and it's live in seconds.
 
 ---
 
-## Deploying to GitHub Pages
-
-This site is ready to deploy as-is. See **[DEPLOY.md](DEPLOY.md)** for the full walkthrough.
-
-Short version — for a user site at `https://itxsalmannkhann.github.io`:
-
-```bash
-cd salman-portfolio
-git init
-git add .
-git commit -m "Portfolio site"
-git branch -M main
-git remote add origin https://github.com/itxsalmannkhann/itxsalmannkhann.github.io.git
-git push -u origin main
-```
-
-Then **Settings → Pages → Source: Deploy from a branch → `main` → `/ (root)` → Save**.
-
-The repo includes `.nojekyll`, and every path is relative, so it works at a domain root
-*or* in a subfolder (`username.github.io/portfolio/`) with no changes.
-
----
-
 ## File structure
 
 ```
@@ -56,7 +33,6 @@ salman-portfolio/
 ├── index.html                 # semantic markup + the hero schematic SVG
 ├── .nojekyll                  # tells GitHub Pages to serve files raw (no Jekyll)
 ├── README.md                  # this file
-├── DEPLOY.md                  # GitHub Pages walkthrough
 ├── assets/
 │   ├── css/
 │   │   └── styles.css         # design tokens, components, responsive rules
